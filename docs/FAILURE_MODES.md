@@ -1,4 +1,5 @@
-# Failure modes
 | Failure | How detected | How handled | Evidence |
 |---|---|---|---|
-| (مثال: خمّن اسم مغطى) | | | |
+| Model returns values for half-covered fields and marks them legible=true (invention risk) | Compare against what is actually visible; never trust model's own legible flag | Confidence from our own signals (image quality, second read, format checks); doubtful fields -> human review | Day-1 covered.jpg: half-covered ID number and birth date both returned as legible |
+| Confident misread of long digit strings (ID number: 11 digits instead of 12) | Length/format validation | Never auto-pass an ID number that fails the length check | Day-1 smoke test, 3 uncovered photos |
+| Model reformats dates and swaps digit systems despite "copy exactly" | Normalization compare in code | Normalize dates/digits in code, not in the prompt | Day-1 smoke test |
