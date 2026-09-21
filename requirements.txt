@@ -1,0 +1,9 @@
+google-genai
+python-dotenv
+pydantic
+opencv-python
+numpy
+pillow
+rapidfuzz
+scikit-learn
+pytest

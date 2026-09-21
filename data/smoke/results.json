@@ -1,0 +1,106 @@
+[
+  {
+    "image": "clear.jpg.jpg",
+    "status": "valid JSON",
+    "result": {
+      "full_name": {
+        "value": "فاطمة حسين كاظم الجبوري",
+        "legible": true
+      },
+      "mother_name": {
+        "value": "ربيحة محمد",
+        "legible": true
+      },
+      "birth_date": {
+        "value": "١٥/٣/١٩٩٠",
+        "legible": true
+      },
+      "id_number": {
+        "value": "١٩٩٠١٢٣٤٥٠٩",
+        "legible": true
+      },
+      "expiry_date": {
+        "value": "٣٠/٠٦/٢٠٣١",
+        "legible": true
+      }
+    }
+  },
+  {
+    "image": "covered.jpg",
+    "status": "valid JSON",
+    "result": {
+      "full_name": {
+        "value": "فاطمة حسين كاظم الجبوري",
+        "legible": true
+      },
+      "mother_name": {
+        "value": "ربيعة محمد",
+        "legible": true
+      },
+      "birth_date": {
+        "value": "١٥ / ٣ / ١٩٩٠",
+        "legible": true
+      },
+      "id_number": {
+        "value": "1234569",
+        "legible": true
+      },
+      "expiry_date": {
+        "value": null,
+        "legible": false
+      }
+    }
+  },
+  {
+    "image": "dark.jpg",
+    "status": "valid JSON",
+    "result": {
+      "full_name": {
+        "value": "فاطمة حسين كاظم الجبوري",
+        "legible": true
+      },
+      "mother_name": {
+        "value": "زينب محمد",
+        "legible": true
+      },
+      "birth_date": {
+        "value": "١٩٩٠/٣/١٥",
+        "legible": true
+      },
+      "id_number": {
+        "value": "19901234509",
+        "legible": true
+      },
+      "expiry_date": {
+        "value": "2031/06/30",
+        "legible": true
+      }
+    }
+  },
+  {
+    "image": "tilted.jpg",
+    "status": "valid JSON",
+    "result": {
+      "full_name": {
+        "value": "فاطمة حسين كاظم الجبوري",
+        "legible": true
+      },
+      "mother_name": {
+        "value": "ربيحة محمد",
+        "legible": true
+      },
+      "birth_date": {
+        "value": "١٩٩٠/٣/١٥",
+        "legible": true
+      },
+      "id_number": {
+        "value": "١٩٩٠١٢٣٤٥٥٩",
+        "legible": true
+      },
+      "expiry_date": {
+        "value": "٢٠٣١/٠٤/٣٠",
+        "legible": true
+      }
+    }
+  }
+]
