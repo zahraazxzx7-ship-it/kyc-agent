@@ -24,3 +24,10 @@ ACTIVITIES = [
     "تصليح السيارات", "مكتب سفر وسياحة", "بيع الهواتف والإكسسوارات", "مخبز",
     "بيع مواد البناء", "صالون حلاقة", "مكتبة وقرطاسية", "بيع الخضروات والفواكه",
 ]
+# Fields expected per document type (must match the keys used in render.py / build_truth.py)
+DOC_FIELDS = {
+    "id": ["full_name", "mother_name", "birth_date", "id_number", "issue_date", "expiry_date"],
+    "license": ["business_name", "owner_name", "license_number", "activity", "address",
+                "issue_date", "expiry_date"],
+    "tax": ["taxpayer_name", "tax_number", "activity", "issue_date"],
+}
