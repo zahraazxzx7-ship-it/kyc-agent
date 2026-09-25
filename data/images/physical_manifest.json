@@ -1,0 +1,164 @@
+[
+  {
+    "person_id": "P001",
+    "doc_type": "id",
+    "file": "P001_id_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "id",
+    "file": "P001_id_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "id",
+    "file": "P001_id_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "license",
+    "file": "P001_license_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "license",
+    "file": "P001_license_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "license",
+    "file": "P001_license_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "tax",
+    "file": "P001_tax_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "tax",
+    "file": "P001_tax_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "tax",
+    "file": "P001_tax_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "id",
+    "file": "P002_id_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "id",
+    "file": "P002_id_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "id",
+    "file": "P002_id_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "license",
+    "file": "P002_license_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "license",
+    "file": "P002_license_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "license",
+    "file": "P002_license_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "tax",
+    "file": "P002_tax_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "tax",
+    "file": "P002_tax_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "tax",
+    "file": "P002_tax_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "id",
+    "file": "P003_id_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "id",
+    "file": "P003_id_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "id",
+    "file": "P003_id_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "license",
+    "file": "P003_license_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "license",
+    "file": "P003_license_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "license",
+    "file": "P003_license_phone3.jpg",
+    "condition": "tilted angle"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "tax",
+    "file": "P003_tax_phone1.jpg",
+    "condition": "normal light, straight angle"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "tax",
+    "file": "P003_tax_phone2.jpg",
+    "condition": "dim light"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "tax",
+    "file": "P003_tax_phone3.jpg",
+    "condition": "tilted angle"
+  }
+]
