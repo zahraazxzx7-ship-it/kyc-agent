@@ -1,0 +1,866 @@
+[
+  {
+    "person_id": "P001",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P001_id.png"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P001_license.png"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P001_tax.png"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P002_id.png"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P002_license.png"
+  },
+  {
+    "person_id": "P002",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P002_tax.png"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P003_id.png"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P003_license.png"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P003_tax.png"
+  },
+  {
+    "person_id": "P004",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P004_id.png"
+  },
+  {
+    "person_id": "P004",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P004_license.png"
+  },
+  {
+    "person_id": "P004",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P004_tax.png"
+  },
+  {
+    "person_id": "P005",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P005_id.png"
+  },
+  {
+    "person_id": "P005",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P005_license.png"
+  },
+  {
+    "person_id": "P005",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P005_tax.png"
+  },
+  {
+    "person_id": "P006",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P006_id.png"
+  },
+  {
+    "person_id": "P006",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P006_license.png"
+  },
+  {
+    "person_id": "P006",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P006_tax.png"
+  },
+  {
+    "person_id": "P007",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P007_id.png"
+  },
+  {
+    "person_id": "P007",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P007_license.png"
+  },
+  {
+    "person_id": "P007",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P007_tax.png"
+  },
+  {
+    "person_id": "P008",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P008_id.png"
+  },
+  {
+    "person_id": "P008",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P008_license.png"
+  },
+  {
+    "person_id": "P008",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P008_tax.png"
+  },
+  {
+    "person_id": "P009",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P009_id.png"
+  },
+  {
+    "person_id": "P009",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P009_license.png"
+  },
+  {
+    "person_id": "P009",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P009_tax.png"
+  },
+  {
+    "person_id": "P010",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P010_id.png"
+  },
+  {
+    "person_id": "P010",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P010_license.png"
+  },
+  {
+    "person_id": "P010",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P010_tax.png"
+  },
+  {
+    "person_id": "P011",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P011_id.png"
+  },
+  {
+    "person_id": "P011",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P011_license.png"
+  },
+  {
+    "person_id": "P011",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P011_tax.png"
+  },
+  {
+    "person_id": "P012",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P012_id.png"
+  },
+  {
+    "person_id": "P012",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P012_license.png"
+  },
+  {
+    "person_id": "P012",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P012_tax.png"
+  },
+  {
+    "person_id": "P013",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P013_id.png"
+  },
+  {
+    "person_id": "P013",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P013_license.png"
+  },
+  {
+    "person_id": "P013",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P013_tax.png"
+  },
+  {
+    "person_id": "P014",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P014_id.png"
+  },
+  {
+    "person_id": "P014",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P014_license.png"
+  },
+  {
+    "person_id": "P014",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P014_tax.png"
+  },
+  {
+    "person_id": "P015",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P015_id.png"
+  },
+  {
+    "person_id": "P015",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P015_license.png"
+  },
+  {
+    "person_id": "P015",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P015_tax.png"
+  },
+  {
+    "person_id": "P016",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P016_id.png"
+  },
+  {
+    "person_id": "P016",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P016_license.png"
+  },
+  {
+    "person_id": "P016",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P016_tax.png"
+  },
+  {
+    "person_id": "P017",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P017_id.png"
+  },
+  {
+    "person_id": "P017",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P017_license.png"
+  },
+  {
+    "person_id": "P017",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P017_tax.png"
+  },
+  {
+    "person_id": "P018",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P018_id.png"
+  },
+  {
+    "person_id": "P018",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P018_license.png"
+  },
+  {
+    "person_id": "P018",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P018_tax.png"
+  },
+  {
+    "person_id": "P019",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P019_id.png"
+  },
+  {
+    "person_id": "P019",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P019_license.png"
+  },
+  {
+    "person_id": "P019",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P019_tax.png"
+  },
+  {
+    "person_id": "P020",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P020_id.png"
+  },
+  {
+    "person_id": "P020",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P020_license.png"
+  },
+  {
+    "person_id": "P020",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P020_tax.png"
+  },
+  {
+    "person_id": "P021",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P021_id.png"
+  },
+  {
+    "person_id": "P021",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P021_license.png"
+  },
+  {
+    "person_id": "P021",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P021_tax.png"
+  },
+  {
+    "person_id": "P022",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P022_id.png"
+  },
+  {
+    "person_id": "P022",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P022_license.png"
+  },
+  {
+    "person_id": "P022",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P022_tax.png"
+  },
+  {
+    "person_id": "P023",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P023_id.png"
+  },
+  {
+    "person_id": "P023",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P023_license.png"
+  },
+  {
+    "person_id": "P023",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P023_tax.png"
+  },
+  {
+    "person_id": "P024",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P024_id.png"
+  },
+  {
+    "person_id": "P024",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P024_license.png"
+  },
+  {
+    "person_id": "P024",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P024_tax.png"
+  },
+  {
+    "person_id": "P025",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P025_id.png"
+  },
+  {
+    "person_id": "P025",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P025_license.png"
+  },
+  {
+    "person_id": "P025",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P025_tax.png"
+  },
+  {
+    "person_id": "P026",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P026_id.png"
+  },
+  {
+    "person_id": "P026",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P026_license.png"
+  },
+  {
+    "person_id": "P026",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P026_tax.png"
+  },
+  {
+    "person_id": "P027",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P027_id.png"
+  },
+  {
+    "person_id": "P027",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P027_license.png"
+  },
+  {
+    "person_id": "P027",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P027_tax.png"
+  },
+  {
+    "person_id": "P028",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P028_id.png"
+  },
+  {
+    "person_id": "P028",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P028_license.png"
+  },
+  {
+    "person_id": "P028",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P028_tax.png"
+  },
+  {
+    "person_id": "P029",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "medium",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P029_id.png"
+  },
+  {
+    "person_id": "P029",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P029_license.png"
+  },
+  {
+    "person_id": "P029",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "heavy",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P029_tax.png"
+  },
+  {
+    "person_id": "P030",
+    "doc_type": "id",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P030_id.png"
+  },
+  {
+    "person_id": "P030",
+    "doc_type": "license",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P030_license.png"
+  },
+  {
+    "person_id": "P030",
+    "doc_type": "tax",
+    "variant": "camera",
+    "severity": "light",
+    "occluded_field": null,
+    "path": "data\\images\\camera\\P030_tax.png"
+  },
+  {
+    "person_id": "P017",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P017_tax_occ.png"
+  },
+  {
+    "person_id": "P001",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P001_tax_occ.png"
+  },
+  {
+    "person_id": "P011",
+    "doc_type": "id",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "id_number",
+    "path": "data\\images\\occluded\\P011_id_occ.png"
+  },
+  {
+    "person_id": "P019",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P019_tax_occ.png"
+  },
+  {
+    "person_id": "P003",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P003_tax_occ.png"
+  },
+  {
+    "person_id": "P010",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P010_tax_occ.png"
+  },
+  {
+    "person_id": "P027",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P027_tax_occ.png"
+  },
+  {
+    "person_id": "P016",
+    "doc_type": "id",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "id_number",
+    "path": "data\\images\\occluded\\P016_id_occ.png"
+  },
+  {
+    "person_id": "P022",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P022_tax_occ.png"
+  },
+  {
+    "person_id": "P009",
+    "doc_type": "license",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "license_number",
+    "path": "data\\images\\occluded\\P009_license_occ.png"
+  },
+  {
+    "person_id": "P005",
+    "doc_type": "license",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "expiry_date",
+    "path": "data\\images\\occluded\\P005_license_occ.png"
+  },
+  {
+    "person_id": "P020",
+    "doc_type": "license",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "expiry_date",
+    "path": "data\\images\\occluded\\P020_license_occ.png"
+  },
+  {
+    "person_id": "P007",
+    "doc_type": "id",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "birth_date",
+    "path": "data\\images\\occluded\\P007_id_occ.png"
+  },
+  {
+    "person_id": "P013",
+    "doc_type": "license",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "expiry_date",
+    "path": "data\\images\\occluded\\P013_license_occ.png"
+  },
+  {
+    "person_id": "P024",
+    "doc_type": "tax",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "tax_number",
+    "path": "data\\images\\occluded\\P024_tax_occ.png"
+  },
+  {
+    "person_id": "P025",
+    "doc_type": "license",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "license_number",
+    "path": "data\\images\\occluded\\P025_license_occ.png"
+  },
+  {
+    "person_id": "P030",
+    "doc_type": "id",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "birth_date",
+    "path": "data\\images\\occluded\\P030_id_occ.png"
+  },
+  {
+    "person_id": "P014",
+    "doc_type": "license",
+    "variant": "occlusion",
+    "severity": null,
+    "occluded_field": "expiry_date",
+    "path": "data\\images\\occluded\\P014_license_occ.png"
+  }
+]

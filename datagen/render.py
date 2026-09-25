@@ -2,9 +2,6 @@ import html, json, sys
 from playwright.sync_api import sync_playwright
 from config import ROOT
 
-sys.stdout.reconfigure(encoding="utf-8")
-LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else None
-
 AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 NUMERIC = {"id_number", "license_number", "tax_number"}
 
@@ -36,9 +33,12 @@ body{margin:0;background:#fff;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
 .blank{display:inline-block;min-width:170px;border-bottom:1px solid #999}
 .photo{width:170px;height:210px;border:2px solid #999;background:#e6e6e6;color:#888;display:flex;align-items:center;justify-content:center;font-size:18px}
 .wm{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-22deg);font-size:72px;font-weight:700;color:rgba(0,0,0,.07);white-space:nowrap}
+.cover{display:inline-block;width:150px;height:28px;background:linear-gradient(135deg,#d9b38c,#c99a6b);border-radius:8px;box-shadow:inset 0 0 6px rgba(0,0,0,.25)}
 """
 
-def value_html(doc, key, value):
+def value_html(doc, key, value, occlude_key=None):
+    if key == occlude_key:
+        return '<span class="cover"></span>'
     if value is None:
         return '<span class="blank">&nbsp;</span>'
     text = str(value)
@@ -52,10 +52,11 @@ def value_html(doc, key, value):
     cls = "val hw" if key in doc["handwritten_fields"] else "val"
     return f'<span class="{cls}">{text}</span>'
 
-def build_html(doc_type, doc):
+def build_html(doc_type, doc, occlude_key=None):
     lay = LAYOUT[doc_type]
     rows = "".join(
-        f'<div class="row"><span class="lab">{label}:</span>{value_html(doc, key, doc["fields"].get(key))}</div>'
+        f'<div class="row"><span class="lab">{label}:</span>'
+        f'{value_html(doc, key, doc["fields"].get(key), occlude_key)}</div>'
         for key, label in lay["rows"])
     photo = '<div class="photo">صورة</div>' if doc_type == "id" else ""
     return f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>
@@ -64,20 +65,25 @@ def build_html(doc_type, doc):
 <div class="body"><div class="rows">{rows}</div>{photo}</div>
 <div class="wm">عينة · SPECIMEN</div></div></body></html>"""
 
-identities = json.loads((ROOT / "data/truth/identities.json").read_text(encoding="utf-8"))
-if LIMIT:
-    identities = identities[:LIMIT]
-out_dir = ROOT / "data" / "images" / "clean"
-out_dir.mkdir(parents=True, exist_ok=True)
+def render_all(limit=None):
+    sys.stdout.reconfigure(encoding="utf-8")
+    identities = json.loads((ROOT / "data/truth/identities.json").read_text(encoding="utf-8"))
+    if limit:
+        identities = identities[:limit]
+    out_dir = ROOT / "data" / "images" / "clean"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(device_scale_factor=2, viewport={"width": 1100, "height": 900})
+        n = 0
+        for x in identities:
+            for doc_type, doc in x["documents"].items():
+                page.set_content(build_html(doc_type, doc))
+                page.locator("#doc").screenshot(path=str(out_dir / f"{x['person_id']}_{doc_type}.png"))
+                n += 1
+        browser.close()
+    print(f"rendered {n} images -> {out_dir}")
 
-with sync_playwright() as p:
-    browser = p.chromium.launch()
-    page = browser.new_page(device_scale_factor=2, viewport={"width": 1100, "height": 900})
-    n = 0
-    for x in identities:
-        for doc_type, doc in x["documents"].items():
-            page.set_content(build_html(doc_type, doc))
-            page.locator("#doc").screenshot(path=str(out_dir / f"{x['person_id']}_{doc_type}.png"))
-            n += 1
-    browser.close()
-print(f"rendered {n} images -> {out_dir}")
+if __name__ == "__main__":
+    limit = int(sys.argv[1]) if len(sys.argv) > 1 else None
+    render_all(limit)
