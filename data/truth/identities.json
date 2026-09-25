@@ -1,0 +1,1418 @@
+[
+  {
+    "scenario": "spelling_variant",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "مؤيد حسن علوان التميمي",
+          "mother_name": "بشرى خليل",
+          "birth_date": "2001-07-13",
+          "id_number": "884801845146",
+          "issue_date": "2023-09-26",
+          "expiry_date": "2033-09-26"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "مكتبة الهدى",
+          "owner_name": "مؤيد حسن علوان التميمى",
+          "license_number": "582814893",
+          "activity": "مكتبة وقرطاسية",
+          "address": "ميسان - العمارة - شارع دجلة",
+          "issue_date": "2025-09-02",
+          "expiry_date": "2028-09-02"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "مؤيد حسن علوان التميمي",
+          "tax_number": "9809570154",
+          "activity": "مكتبة وقرطاسية",
+          "issue_date": "2019-09-18"
+        }
+      }
+    },
+    "person_id": "P001",
+    "split": "test"
+  },
+  {
+    "scenario": "name_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "name_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عدنان هادي سليم الربيعي",
+          "mother_name": "بدرية جبار",
+          "birth_date": "1966-06-16",
+          "id_number": "883777014363",
+          "issue_date": "2024-10-17",
+          "expiry_date": "2034-10-17"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مطعم القصر",
+          "owner_name": "عدنان هادي محمود الراوي",
+          "license_number": "888568557",
+          "activity": "مطعم",
+          "address": "النجف - حي السلام - شارع 20",
+          "issue_date": "2024-07-14",
+          "expiry_date": "2027-07-14"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "عدنان هادي سليم الربيعي",
+          "tax_number": "2351823374",
+          "activity": "مطعم",
+          "issue_date": "2019-12-17"
+        }
+      }
+    },
+    "person_id": "P002",
+    "split": "test"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبد الكريم صبري جاسم العامري",
+          "mother_name": "نهلة محمود",
+          "birth_date": "1966-02-28",
+          "id_number": "527868011280",
+          "issue_date": "2022-09-28",
+          "expiry_date": "2032-09-28"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "ورشة الصقر للتصليح",
+          "owner_name": "عبد الكريم صبري جاسم العامري",
+          "license_number": "362045053",
+          "activity": "تصليح السيارات",
+          "address": "ديالى - بعقوبة - شارع الصناعة",
+          "issue_date": "2026-02-28",
+          "expiry_date": "2029-02-28"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "عبد الكريم صبري جاسم العامري",
+          "tax_number": "6869232260",
+          "activity": "تصليح السيارات",
+          "issue_date": "2020-06-19"
+        }
+      }
+    },
+    "person_id": "P003",
+    "split": "test"
+  },
+  {
+    "scenario": "spelling_variant",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "إسماعيل حقي إبراهيم البياتي",
+          "mother_name": "شيرين يونس",
+          "birth_date": "1969-01-09",
+          "id_number": "447382997376",
+          "issue_date": "2019-05-09",
+          "expiry_date": "2029-05-09"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "صيدلية الحياة",
+          "owner_name": "اسماعيل حقي ابراهيم البياتي",
+          "license_number": "756670106",
+          "activity": "صيدلية",
+          "address": "كركوك - الحويجة - شارع المركز",
+          "issue_date": "2026-05-30",
+          "expiry_date": "2029-05-28"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "إسماعيل حقي إبراهيم البياتي",
+          "tax_number": "2333872624",
+          "activity": "صيدلية",
+          "issue_date": "2022-09-15"
+        }
+      }
+    },
+    "person_id": "P004",
+    "split": "dev"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "أنيس نعيم مديح العباسي",
+          "mother_name": "ابتسام حميد",
+          "birth_date": "1999-09-08",
+          "id_number": "970831727889",
+          "issue_date": "2020-03-12",
+          "expiry_date": "2030-03-12"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "فواكه الموسم",
+          "owner_name": "أنيس نعيم مديح العباسي",
+          "license_number": "898687277",
+          "activity": "بيع الخضروات والفواكه",
+          "address": "نينوى - تلكيف - شارع المطار",
+          "issue_date": "2026-03-08",
+          "expiry_date": "2029-03-08"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "أنيس نعيم مديح العباسي",
+          "tax_number": "5873471434",
+          "activity": "بيع الخضروات والفواكه",
+          "issue_date": "2023-10-08"
+        }
+      }
+    },
+    "person_id": "P005",
+    "split": "dev"
+  },
+  {
+    "scenario": "expired_license",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "license_expired"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "خالد وليد إدريس الحريري",
+          "mother_name": "إلهام صبري",
+          "birth_date": "1974-07-20",
+          "id_number": "565840449972",
+          "issue_date": "2025-09-21",
+          "expiry_date": "2035-09-21"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مكتب الرحال للسياحة",
+          "owner_name": "خالد وليد إدريس الحريري",
+          "license_number": "688675339",
+          "activity": "مكتب سفر وسياحة",
+          "address": "أربيل - شارع 30 - منطقة الإسكان",
+          "issue_date": "2022-11-06",
+          "expiry_date": "2025-11-06"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "خالد وليد إدريس الحريري",
+          "tax_number": "7057662702",
+          "activity": "مكتب سفر وسياحة",
+          "issue_date": "2020-07-13"
+        }
+      }
+    },
+    "person_id": "P006",
+    "split": "test"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "حامد سعد خضر الدراجي",
+          "mother_name": "نوال طه",
+          "birth_date": "1986-10-02",
+          "id_number": "910801326773",
+          "issue_date": "2021-10-20",
+          "expiry_date": "2031-10-20"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "أسواق البركة",
+          "owner_name": "حامد سعد خضر الدراجي",
+          "license_number": "360647468",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "address": "ذي قار - الشطرة - شارع الجسر",
+          "issue_date": "2026-06-14",
+          "expiry_date": "2029-06-14"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "حامد سعد خضر الدراجي",
+          "tax_number": "4430980500",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "issue_date": "2019-11-05"
+        }
+      }
+    },
+    "person_id": "P007",
+    "split": "calib"
+  },
+  {
+    "scenario": "missing_field",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "missing_field:license.expiry_date"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "بشار فهد يوسف الجحيشي",
+          "mother_name": "علا كريم",
+          "birth_date": "1987-09-04",
+          "id_number": "540640909743",
+          "issue_date": "2020-03-12",
+          "expiry_date": "2030-03-12"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "ملابس العيد",
+          "owner_name": "بشار فهد يوسف الجحيشي",
+          "license_number": "494210470",
+          "activity": "بيع الملابس الجاهزة",
+          "address": "نينوى - سنجار - شارع السوق",
+          "issue_date": "2024-08-30",
+          "expiry_date": null
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "بشار فهد يوسف الجحيشي",
+          "tax_number": "2456232858",
+          "activity": "بيع الملابس الجاهزة",
+          "issue_date": "2023-04-12"
+        }
+      }
+    },
+    "person_id": "P008",
+    "split": "test"
+  },
+  {
+    "scenario": "missing_field",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "missing_field:license.expiry_date"
+    ],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "أوس مهند إبراهيم القريشي",
+          "mother_name": "حنين فؤاد",
+          "birth_date": "1988-07-05",
+          "id_number": "845171236851",
+          "issue_date": "2022-01-21",
+          "expiry_date": "2032-01-21"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "صالون أوس للحلاقة",
+          "owner_name": "أوس مهند إبراهيم القريشي",
+          "license_number": "917549651",
+          "activity": "صالون حلاقة",
+          "address": "السليمانية - رانية - شارع المدينة",
+          "issue_date": "2026-04-30",
+          "expiry_date": null
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "أوس مهند إبراهيم القريشي",
+          "tax_number": "9593174612",
+          "activity": "صالون حلاقة",
+          "issue_date": "2020-11-04"
+        }
+      }
+    },
+    "person_id": "P009",
+    "split": "dev"
+  },
+  {
+    "scenario": "activity_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "activity_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبد الرحمن هادي كاظم العبيدي",
+          "mother_name": "سعاد إبراهيم",
+          "birth_date": "1966-12-16",
+          "id_number": "418393352904",
+          "issue_date": "2019-07-27",
+          "expiry_date": "2029-07-27"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "أسواق الخير",
+          "owner_name": "عبد الرحمن هادي كاظم العبيدي",
+          "license_number": "384210205",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "address": "بغداد - الكرادة - شارع 42",
+          "issue_date": "2026-03-16",
+          "expiry_date": "2029-03-16"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "عبد الرحمن هادي كاظم العبيدي",
+          "tax_number": "6024026811",
+          "activity": "تصليح السيارات",
+          "issue_date": "2022-09-28"
+        }
+      }
+    },
+    "person_id": "P010",
+    "split": "test"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبد العظيم خلف عواد الجنابي",
+          "mother_name": "رجاء حسين",
+          "birth_date": "1992-03-16",
+          "id_number": "912191361939",
+          "issue_date": "2024-05-06",
+          "expiry_date": "2034-05-06"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "موبايلات العصر",
+          "owner_name": "عبد العظيم خلف عواد الجنابي",
+          "license_number": "799854353",
+          "activity": "بيع الهواتف والإكسسوارات",
+          "address": "بغداد - الكاظمية - شارع الزهراء",
+          "issue_date": "2025-05-29",
+          "expiry_date": "2028-05-28"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "عبد العظيم خلف عواد الجنابي",
+          "tax_number": "5751079911",
+          "activity": "بيع الهواتف والإكسسوارات",
+          "issue_date": "2024-12-15"
+        }
+      }
+    },
+    "person_id": "P011",
+    "split": "test"
+  },
+  {
+    "scenario": "expired_id",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "id_expired"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبد الله صيهود راضي الكناني",
+          "mother_name": "ميعاد صبحي",
+          "birth_date": "1996-11-01",
+          "id_number": "461832421024",
+          "issue_date": "2013-04-23",
+          "expiry_date": "2023-04-23"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مواد بناء المستقبل",
+          "owner_name": "عبد الله صيهود راضي الكناني",
+          "license_number": "571746488",
+          "activity": "بيع مواد البناء",
+          "address": "ميسان - علي الغربي - شارع البلدية",
+          "issue_date": "2024-09-27",
+          "expiry_date": "2027-09-27"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "عبد الله صيهود راضي الكناني",
+          "tax_number": "1659401399",
+          "activity": "بيع مواد البناء",
+          "issue_date": "2025-08-12"
+        }
+      }
+    },
+    "person_id": "P012",
+    "split": "test"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "حيدر كاظم جودة الساعدي",
+          "mother_name": "إيمان نوري",
+          "birth_date": "1981-01-24",
+          "id_number": "462316658760",
+          "issue_date": "2022-08-02",
+          "expiry_date": "2032-08-02"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "إكسسوارات فونك",
+          "owner_name": "حيدر كاظم جودة الساعدي",
+          "license_number": "196705466",
+          "activity": "بيع الهواتف والإكسسوارات",
+          "address": "البصرة - الزبير - شارع السوق",
+          "issue_date": "2025-07-07",
+          "expiry_date": "2028-07-07"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "حيدر كاظم جودة الساعدي",
+          "tax_number": "4734670656",
+          "activity": "بيع الهواتف والإكسسوارات",
+          "issue_date": "2019-11-27"
+        }
+      }
+    },
+    "person_id": "P013",
+    "split": "calib"
+  },
+  {
+    "scenario": "spelling_variant",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "حمزة غسان صبحي السامرائي",
+          "mother_name": "منى ياسين",
+          "birth_date": "1982-02-07",
+          "id_number": "881618495931",
+          "issue_date": "2022-11-09",
+          "expiry_date": "2032-11-09"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "حلاقة اللمسة الأخيرة",
+          "owner_name": "حمزه غسان صبحي السامرائي",
+          "license_number": "513164752",
+          "activity": "صالون حلاقة",
+          "address": "صلاح الدين - تكريت - شارع القادسية",
+          "issue_date": "2025-09-10",
+          "expiry_date": "2028-09-10"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "حمزة غسان صبحي السامرائي",
+          "tax_number": "5192832764",
+          "activity": "صالون حلاقة",
+          "issue_date": "2021-12-19"
+        }
+      }
+    },
+    "person_id": "P014",
+    "split": "calib"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "جاسم حمو زبير المندلاوي",
+          "mother_name": "آمنة قاسم",
+          "birth_date": "1992-10-05",
+          "id_number": "916934060883",
+          "issue_date": "2023-11-15",
+          "expiry_date": "2033-11-15"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "صالون الوسام",
+          "owner_name": "جاسم حمو زبير المندلاوي",
+          "license_number": "695148465",
+          "activity": "صالون حلاقة",
+          "address": "ديالى - خانقين - شارع الإمام",
+          "issue_date": "2024-12-19",
+          "expiry_date": "2027-12-19"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "جاسم حمو زبير المندلاوي",
+          "tax_number": "3366299468",
+          "activity": "صالون حلاقة",
+          "issue_date": "2022-07-08"
+        }
+      }
+    },
+    "person_id": "P015",
+    "split": "dev"
+  },
+  {
+    "scenario": "expired_id",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "id_expired"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبد اللطيف حازم يحيى الفهداوي",
+          "mother_name": "سناء صبحي",
+          "birth_date": "1989-04-04",
+          "id_number": "134824771093",
+          "issue_date": "2014-01-10",
+          "expiry_date": "2024-01-10"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "صيدلية الصحة",
+          "owner_name": "عبد اللطيف حازم يحيى الفهداوي",
+          "license_number": "186131712",
+          "activity": "صيدلية",
+          "address": "ديالى - المقدادية - شارع التربية",
+          "issue_date": "2025-09-29",
+          "expiry_date": "2028-09-28"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "عبد اللطيف حازم يحيى الفهداوي",
+          "tax_number": "9467737826",
+          "activity": "صيدلية",
+          "issue_date": "2024-08-03"
+        }
+      }
+    },
+    "person_id": "P016",
+    "split": "dev"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "محسن دحام جواد العبودي",
+          "mother_name": "فاطمة سلمان",
+          "birth_date": "1974-01-17",
+          "id_number": "442160733754",
+          "issue_date": "2022-09-22",
+          "expiry_date": "2032-09-22"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مواد بناء الشموخ",
+          "owner_name": "محسن دحام جواد العبودي",
+          "license_number": "403654145",
+          "activity": "بيع مواد البناء",
+          "address": "الأنبار - الفلوجة - شارع المستشفى",
+          "issue_date": "2026-03-12",
+          "expiry_date": "2029-03-12"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "محسن دحام جواد العبودي",
+          "tax_number": "9501429401",
+          "activity": "بيع مواد البناء",
+          "issue_date": "2023-08-14"
+        }
+      }
+    },
+    "person_id": "P017",
+    "split": "test"
+  },
+  {
+    "scenario": "expired_id",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "id_expired"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "مازن رحيم كاظم الساعدي",
+          "mother_name": "نادية خليل",
+          "birth_date": "1966-12-06",
+          "id_number": "378742967175",
+          "issue_date": "2015-10-08",
+          "expiry_date": "2025-10-08"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "مخبز ومطعم الفنار",
+          "owner_name": "مازن رحيم كاظم الساعدي",
+          "license_number": "225674680",
+          "activity": "مخبز",
+          "address": "واسط - الحي - شارع السوق",
+          "issue_date": "2026-04-21",
+          "expiry_date": "2029-04-21"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "مازن رحيم كاظم الساعدي",
+          "tax_number": "6168087603",
+          "activity": "مخبز",
+          "issue_date": "2022-01-08"
+        }
+      }
+    },
+    "person_id": "P018",
+    "split": "calib"
+  },
+  {
+    "scenario": "spelling_variant",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "علاء كمال الدين طه الهاشمي",
+          "mother_name": "زينب علوان",
+          "birth_date": "1994-09-16",
+          "id_number": "130564139537",
+          "issue_date": "2025-03-31",
+          "expiry_date": "2035-03-28"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "أزياء البصمة",
+          "owner_name": "علاء كمال الدين طه الهاشمى",
+          "license_number": "824238849",
+          "activity": "بيع الملابس الجاهزة",
+          "address": "أربيل - عينكاوه - شارع الكنيسة",
+          "issue_date": "2024-08-12",
+          "expiry_date": "2027-08-12"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "علاء كمال الدين طه الهاشمي",
+          "tax_number": "6328710122",
+          "activity": "بيع الملابس الجاهزة",
+          "issue_date": "2022-08-21"
+        }
+      }
+    },
+    "person_id": "P019",
+    "split": "test"
+  },
+  {
+    "scenario": "name_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "name_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "طارق رشيد عبد الغني الخزرجي",
+          "mother_name": "هناء داوود",
+          "birth_date": "1972-09-10",
+          "id_number": "799938677496",
+          "issue_date": "2025-04-24",
+          "expiry_date": "2035-04-24"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مكتبة الفكر العربي",
+          "owner_name": "طارق رشيد محمود الراوي",
+          "license_number": "233412328",
+          "activity": "مكتبة وقرطاسية",
+          "address": "بغداد - الأعظمية - شارع الضباط",
+          "issue_date": "2024-11-07",
+          "expiry_date": "2027-11-07"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "طارق رشيد عبد الغني الخزرجي",
+          "tax_number": "8974034471",
+          "activity": "مكتبة وقرطاسية",
+          "issue_date": "2019-12-15"
+        }
+      }
+    },
+    "person_id": "P020",
+    "split": "dev"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "سعدون مكي عبد الهادي الطائي",
+          "mother_name": "فوزية كامل",
+          "birth_date": "1990-02-12",
+          "id_number": "613542784980",
+          "issue_date": "2021-05-23",
+          "expiry_date": "2031-05-23"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "خضروات النبع",
+          "owner_name": "سعدون مكي عبد الهادي الطائي",
+          "license_number": "224118244",
+          "activity": "بيع الخضروات والفواكه",
+          "address": "ذي قار - الناصرية - شارع الحبوبي",
+          "issue_date": "2025-06-02",
+          "expiry_date": "2028-06-02"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "سعدون مكي عبد الهادي الطائي",
+          "tax_number": "4487401640",
+          "activity": "بيع الخضروات والفواكه",
+          "issue_date": "2021-12-22"
+        }
+      }
+    },
+    "person_id": "P021",
+    "split": "calib"
+  },
+  {
+    "scenario": "expired_license",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "license_expired"
+    ],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبد الوهاب مروان حميد العيساوي",
+          "mother_name": "علا سالم",
+          "birth_date": "1968-01-24",
+          "id_number": "723869222196",
+          "issue_date": "2022-08-21",
+          "expiry_date": "2032-08-21"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "مركز سيارات التميز",
+          "owner_name": "عبد الوهاب مروان حميد العيساوي",
+          "license_number": "337474074",
+          "activity": "تصليح السيارات",
+          "address": "واسط - الكوت - شارع الصناعة",
+          "issue_date": "2020-04-24",
+          "expiry_date": "2023-04-24"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "عبد الوهاب مروان حميد العيساوي",
+          "tax_number": "8594647436",
+          "activity": "تصليح السيارات",
+          "issue_date": "2022-04-16"
+        }
+      }
+    },
+    "person_id": "P022",
+    "split": "dev"
+  },
+  {
+    "scenario": "activity_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "activity_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "إبراهيم خليل مهدي الساعدي",
+          "mother_name": "فاطمة حيدر",
+          "birth_date": "1968-01-13",
+          "id_number": "926758692617",
+          "issue_date": "2019-06-02",
+          "expiry_date": "2029-06-02"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مطعم دجلة",
+          "owner_name": "إبراهيم خليل مهدي الساعدي",
+          "license_number": "505377351",
+          "activity": "مطعم",
+          "address": "البصرة - العشار - شارع الوطن",
+          "issue_date": "2024-11-07",
+          "expiry_date": "2027-11-07"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "إبراهيم خليل مهدي الساعدي",
+          "tax_number": "6064317139",
+          "activity": "صيدلية",
+          "issue_date": "2024-07-10"
+        }
+      }
+    },
+    "person_id": "P023",
+    "split": "dev"
+  },
+  {
+    "scenario": "spelling_variant",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "أمين حيدر علي المياحي",
+          "mother_name": "فوزية هادي",
+          "birth_date": "1976-09-28",
+          "id_number": "271822782489",
+          "issue_date": "2019-08-26",
+          "expiry_date": "2029-08-26"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "سوبر ماركت النور",
+          "owner_name": "امين حيدر علي المياحي",
+          "license_number": "934657871",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "address": "ميسان - قلعة صالح - شارع الكورنيش",
+          "issue_date": "2024-09-03",
+          "expiry_date": "2027-09-03"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "taxpayer_name",
+          "tax_number"
+        ],
+        "fields": {
+          "taxpayer_name": "أمين حيدر علي المياحي",
+          "tax_number": "1983930103",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "issue_date": "2025-05-12"
+        }
+      }
+    },
+    "person_id": "P024",
+    "split": "calib"
+  },
+  {
+    "scenario": "name_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "name_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "إياد شاكر عبد الواحد الشمري",
+          "mother_name": "هدى سلمان",
+          "birth_date": "1998-07-03",
+          "id_number": "234352408240",
+          "issue_date": "2025-08-11",
+          "expiry_date": "2035-08-11"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "صيدلية الشفاء",
+          "owner_name": "إياد شاكر لفتة البديري",
+          "license_number": "371094777",
+          "activity": "صيدلية",
+          "address": "الأنبار - الرمادي - شارع المستودع",
+          "issue_date": "2026-02-17",
+          "expiry_date": "2029-02-17"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "إياد شاكر عبد الواحد الشمري",
+          "tax_number": "5711671902",
+          "activity": "صيدلية",
+          "issue_date": "2024-11-18"
+        }
+      }
+    },
+    "person_id": "P025",
+    "split": "calib"
+  },
+  {
+    "scenario": "name_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "name_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "عبود حمادي زغير اللامي",
+          "mother_name": "شريفة حسين",
+          "birth_date": "2002-11-21",
+          "id_number": "826284987769",
+          "issue_date": "2024-06-30",
+          "expiry_date": "2034-06-28"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "خضروات المدينة",
+          "owner_name": "عبود حمادي دحام الفتلاوي",
+          "license_number": "247379965",
+          "activity": "بيع الخضروات والفواكه",
+          "address": "المثنى - الرميثة - شارع الإمام",
+          "issue_date": "2024-04-18",
+          "expiry_date": "2027-04-18"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "عبود حمادي زغير اللامي",
+          "tax_number": "3735454948",
+          "activity": "بيع الخضروات والفواكه",
+          "issue_date": "2023-11-11"
+        }
+      }
+    },
+    "person_id": "P026",
+    "split": "test"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "صلاح عبد الحسين ناصر البهادلي",
+          "mother_name": "سعاد قاسم",
+          "birth_date": "2003-05-26",
+          "id_number": "677738721489",
+          "issue_date": "2019-01-02",
+          "expiry_date": "2029-01-02"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "ورشة النصر للتصليح",
+          "owner_name": "صلاح عبد الحسين ناصر البهادلي",
+          "license_number": "443320037",
+          "activity": "تصليح السيارات",
+          "address": "البصرة - شط العرب - شارع الصناعة",
+          "issue_date": "2024-11-07",
+          "expiry_date": "2027-11-07"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "صلاح عبد الحسين ناصر البهادلي",
+          "tax_number": "8693676320",
+          "activity": "تصليح السيارات",
+          "issue_date": "2022-03-21"
+        }
+      }
+    },
+    "person_id": "P027",
+    "split": "dev"
+  },
+  {
+    "scenario": "expired_license",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "license_expired"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "ياسين عبود دحام الفتلاوي",
+          "mother_name": "فرحة محمد",
+          "birth_date": "1988-07-13",
+          "id_number": "818702621745",
+          "issue_date": "2025-08-14",
+          "expiry_date": "2035-08-14"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مخبز التنور الأصيل",
+          "owner_name": "ياسين عبود دحام الفتلاوي",
+          "license_number": "258657809",
+          "activity": "مخبز",
+          "address": "بابل - المحاويل - شارع الثورة",
+          "issue_date": "2021-11-10",
+          "expiry_date": "2024-11-10"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "ياسين عبود دحام الفتلاوي",
+          "tax_number": "5316117240",
+          "activity": "مخبز",
+          "issue_date": "2020-02-16"
+        }
+      }
+    },
+    "person_id": "P028",
+    "split": "calib"
+  },
+  {
+    "scenario": "clean",
+    "expected_decision": "PASS",
+    "expected_flags": [],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "أحمد جبار فيصل العبادي",
+          "mother_name": "خلود مجيد",
+          "birth_date": "1998-06-26",
+          "id_number": "906990162720",
+          "issue_date": "2020-11-07",
+          "expiry_date": "2030-11-07"
+        }
+      },
+      "license": {
+        "digits": "arabic",
+        "handwritten_fields": [
+          "owner_name",
+          "license_number"
+        ],
+        "fields": {
+          "business_name": "أسواق الأمانة",
+          "owner_name": "أحمد جبار فيصل العبادي",
+          "license_number": "855646417",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "address": "بغداد - المنصور - شارع 14",
+          "issue_date": "2026-05-10",
+          "expiry_date": "2029-05-10"
+        }
+      },
+      "tax": {
+        "digits": "arabic",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "أحمد جبار فيصل العبادي",
+          "tax_number": "6310033092",
+          "activity": "بيع المواد الغذائية بالمفرد",
+          "issue_date": "2024-03-29"
+        }
+      }
+    },
+    "person_id": "P029",
+    "split": "test"
+  },
+  {
+    "scenario": "name_mismatch",
+    "expected_decision": "REVIEW",
+    "expected_flags": [
+      "name_mismatch"
+    ],
+    "documents": {
+      "id": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "full_name": "سفيان مالك محمود الراوي",
+          "mother_name": "منى عدنان",
+          "birth_date": "1976-09-13",
+          "id_number": "845299124190",
+          "issue_date": "2020-06-01",
+          "expiry_date": "2030-06-01"
+        }
+      },
+      "license": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "business_name": "مكتبة الأقلام",
+          "owner_name": "سفيان مالك عطية المشهداني",
+          "license_number": "763193149",
+          "activity": "مكتبة وقرطاسية",
+          "address": "صلاح الدين - بيجي - شارع النفط",
+          "issue_date": "2025-04-29",
+          "expiry_date": "2028-04-28"
+        }
+      },
+      "tax": {
+        "digits": "western",
+        "handwritten_fields": [],
+        "fields": {
+          "taxpayer_name": "سفيان مالك محمود الراوي",
+          "tax_number": "1586518506",
+          "activity": "مكتبة وقرطاسية",
+          "issue_date": "2020-04-13"
+        }
+      }
+    },
+    "person_id": "P030",
+    "split": "calib"
+  }
+]
