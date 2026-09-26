@@ -1,0 +1,32 @@
+[
+  {
+    "person_id": "P004",
+    "scenario": "spelling_variant",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P005",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P009",
+    "scenario": "missing_field",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "تاريخ الانتهاء: field is blank on the document (confidence 0.5)"
+    ]
+  }
+]
