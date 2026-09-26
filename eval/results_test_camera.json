@@ -1,0 +1,123 @@
+[
+  {
+    "person_id": "P001",
+    "scenario": "spelling_variant",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P002",
+    "scenario": "name_mismatch",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "ID name vs license owner name: partial_match -- given name and father's name match, rest differs -- needs human review"
+    ]
+  },
+  {
+    "person_id": "P003",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P006",
+    "scenario": "expired_license",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "license: document is expired"
+    ]
+  },
+  {
+    "person_id": "P008",
+    "scenario": "missing_field",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "تاريخ الانتهاء: field is blank on the document (confidence 0.5)"
+    ]
+  },
+  {
+    "person_id": "P010",
+    "scenario": "activity_mismatch",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "Business activity mismatch: license says 'بيع المواد الغذائية بالمفرد', tax card says 'تصليح السيارات'"
+    ]
+  },
+  {
+    "person_id": "P011",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P012",
+    "scenario": "expired_id",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "id: document is expired",
+      "ID name vs tax card name: mismatch -- given name or father's name differ -- likely a different person"
+    ]
+  },
+  {
+    "person_id": "P017",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P019",
+    "scenario": "spelling_variant",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P026",
+    "scenario": "name_mismatch",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "ID name vs license owner name: partial_match -- given name and father's name match, rest differs -- needs human review"
+    ]
+  },
+  {
+    "person_id": "P029",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  }
+]
