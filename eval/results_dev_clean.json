@@ -33,10 +33,10 @@
     "person_id": "P015",
     "scenario": "clean",
     "expected": "PASS",
-    "actual": "REVIEW",
-    "correct": false,
+    "actual": "PASS",
+    "correct": true,
     "reviewer_summary": [
-      "ID name vs license owner name: mismatch -- given name or father's name differ -- likely a different person"
+      "all fields read with high confidence, no flags"
     ]
   },
   {
@@ -75,10 +75,10 @@
     "person_id": "P023",
     "scenario": "activity_mismatch",
     "expected": "REVIEW",
-    "actual": "PASS",
-    "correct": false,
+    "actual": "REVIEW",
+    "correct": true,
     "reviewer_summary": [
-      "all fields read with high confidence, no flags"
+      "Business activity mismatch: license says 'مطعم', tax card says 'صيدلية'"
     ]
   },
   {
