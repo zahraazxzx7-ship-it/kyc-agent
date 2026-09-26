@@ -28,5 +28,67 @@
     "reviewer_summary": [
       "تاريخ الانتهاء: field is blank on the document (confidence 0.5)"
     ]
+  },
+  {
+    "person_id": "P015",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "REVIEW",
+    "correct": false,
+    "reviewer_summary": [
+      "ID name vs license owner name: mismatch -- given name or father's name differ -- likely a different person"
+    ]
+  },
+  {
+    "person_id": "P016",
+    "scenario": "expired_id",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "id: document is expired",
+      "ID name vs license owner name: partial_match -- given name and father's name match, rest differs -- needs human review"
+    ]
+  },
+  {
+    "person_id": "P020",
+    "scenario": "name_mismatch",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "رقم الإجازة: expected 9 digits, got 8 (confidence 0.15)",
+      "ID name vs license owner name: partial_match -- given name and father's name match, rest differs -- needs human review"
+    ]
+  },
+  {
+    "person_id": "P022",
+    "scenario": "expired_license",
+    "expected": "REVIEW",
+    "actual": "REVIEW",
+    "correct": true,
+    "reviewer_summary": [
+      "license: document is expired"
+    ]
+  },
+  {
+    "person_id": "P023",
+    "scenario": "activity_mismatch",
+    "expected": "REVIEW",
+    "actual": "PASS",
+    "correct": false,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
+  },
+  {
+    "person_id": "P027",
+    "scenario": "clean",
+    "expected": "PASS",
+    "actual": "PASS",
+    "correct": true,
+    "reviewer_summary": [
+      "all fields read with high confidence, no flags"
+    ]
   }
 ]

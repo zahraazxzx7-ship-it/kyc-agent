@@ -1,5 +1,6 @@
 import json
 import sys
+import time
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -35,11 +36,15 @@ def process_identity(person_id: str, source: str = "clean") -> dict:
         validated = validate_document(doc_type, extracted)
         doc_reports[doc_type] = {"image": str(img_path.relative_to(ROOT)),
                                   "extracted": extracted, "validated": validated}
+        time.sleep(3)   # stay under the free-tier 15 requests/minute limit
 
     id_name = doc_reports["id"]["validated"]["fields"].get("full_name", {}).get("normalized")
     license_name = doc_reports["license"]["validated"]["fields"].get("owner_name", {}).get("normalized")
     tax_name = doc_reports["tax"]["validated"]["fields"].get("taxpayer_name", {}).get("normalized")
-    cross = crosscheck_identity(id_name or "", license_name or "", tax_name or "")
+    license_activity = doc_reports["license"]["validated"]["fields"].get("activity", {}).get("normalized")
+    tax_activity = doc_reports["tax"]["validated"]["fields"].get("activity", {}).get("normalized")
+    cross = crosscheck_identity(id_name or "", license_name or "", tax_name or "",
+                                 license_activity, tax_activity)
 
     return {"person_id": person_id, "source": source, "documents": doc_reports, "crosscheck": cross}
 
